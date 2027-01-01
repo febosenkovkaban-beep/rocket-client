@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "rocketclient",
+  "version": "1.0.0",
+  "name": "ROCKET Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rocket.RocketClient"]
+  },
+  "mixins": ["rocket.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4"
+  }
+}
