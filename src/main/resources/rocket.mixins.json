@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.rocket",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinClientPlayer",
+    "MixinInGameHud",
+    "MixinParticleManager",
+    "MixinWorldRenderer"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
